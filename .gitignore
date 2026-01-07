@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虛擬環境
+.venv/
+venv/
+ENV/
+env/
+
+# 模型檔案（通常很大，不建議上傳）
+*.pkl
+*.h5
+*.model
+
+# 訓練資料（如果檔案很大）
+combinedData.csv
+
+# 備份檔案
+*_backup.csv
+*_recorded_*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
